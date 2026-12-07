@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asesorías académicas | Ciencias Físico Matemáticas y Químico Biológicas</title>
+<meta name="description" content="Asesorías de Matemáticas, Física, Química y Biología con asesores de nivel olímpico. Elige tu área y conoce a tu asesor.">
+<meta name="theme-color" content="#070816">
+<meta property="og:title" content="Asesorías académicas | Ciencias Físico Matemáticas y Químico Biológicas">
+<meta property="og:description" content="Entiende de verdad. Sube de nivel. Asesorías de Matemáticas, Física, Química y Biología.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%238b5cf6'/%3E%3Ctext x='32' y='45' font-size='40' text-anchor='middle' fill='white' font-family='Georgia'%3E%E2%88%91%3C/text%3E%3C/svg%3E">
+<script>
+/* Tema antes de pintar (evita parpadeo). Por defecto: oscuro. */
+try{var t=localStorage.getItem("tema");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}
+</script>
+<style>
+:root{--bg:#070816;--ink:#f1f3ff;--mut:#a6aad0;--glass:rgba(255,255,255,.06);--gb:rgba(255,255,255,.13);--vio:#8b5cf6;--cy:#22d3ee;--pink:#f472b6;--gold:#fbbf24;--blob:.38}
+:root[data-theme=light]{--bg:#f3f4ff;--ink:#14163a;--mut:#555a85;--glass:rgba(255,255,255,.75);--gb:rgba(20,22,58,.12);--blob:.22;--cy:#0891b2;--gold:#b45309}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
+a{color:var(--cy)}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+.blobs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.blobs i{position:absolute;border-radius:50%;filter:blur(70px);opacity:var(--blob);animation:fl 18s ease-in-out infinite alternate;will-change:transform}
+.blobs i:nth-child(1){width:380px;height:380px;background:var(--vio);left:-100px;top:-80px}
+.blobs i:nth-child(2){width:340px;height:340px;background:var(--cy);right:-120px;top:25%;animation-delay:-6s}
+.blobs i:nth-child(3){width:300px;height:300px;background:var(--pink);left:25%;bottom:-140px;animation-delay:-12s}
+@keyframes fl{to{transform:translate(50px,-40px) scale(1.15)}}
+#fx{position:fixed;inset:0;z-index:0;pointer-events:none}
+.wrap{position:relative;z-index:1;max-width:1040px;margin:auto;padding:0 20px}
+.serif{font-family:Georgia,"Times New Roman",serif}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:10px}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:-.01em}
+.logo b{background:linear-gradient(90deg,var(--vio),var(--cy));-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav-r{display:flex;gap:8px;align-items:center}
+.hero{padding:30px 0 20px;text-align:center}
+.chip{display:inline-block;background:var(--glass);border:1px solid var(--gb);border-radius:999px;padding:6px 16px;font-size:.88rem;font-weight:600}
+.hero h1{font-size:clamp(2.4rem,8vw,4.6rem);font-weight:800;line-height:1.02;letter-spacing:-.035em;margin:.35em 0}
+.grad{background:linear-gradient(90deg,var(--vio),var(--cy),var(--pink),var(--vio));background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gs 7s linear infinite}
+@keyframes gs{to{background-position:250% 0}}
+.hero p{color:var(--mut);font-size:1.15rem;max-width:620px;margin:.4em auto 1.5em}
+.eq{font-family:Georgia,serif;color:var(--cy);opacity:.85;font-size:.95rem;letter-spacing:.06em;margin-top:22px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--vio),var(--cy));color:#fff;border:0;border-radius:999px;padding:13px 26px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;box-shadow:0 8px 28px rgba(139,92,246,.4);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px) scale(1.03)}
+.btn.ghost{background:var(--glass);color:var(--ink);border:1px solid var(--gb);box-shadow:none;padding:8px 18px}
+.icon-btn{width:40px;height:40px;padding:0;display:grid;place-items:center;font-size:1.1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:30px 0}
+.stat,.card{background:var(--glass);border:1px solid var(--gb);border-radius:24px}
+.stat{padding:18px;text-align:center}
+.stat b{display:block;font-size:2.1rem;font-weight:800;letter-spacing:-.02em;background:linear-gradient(90deg,var(--gold),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--mut);font-size:.9rem}
+h2{font-size:1.9rem;font-weight:800;letter-spacing:-.025em;margin:1.6em 0 .6em}
+.sub{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.card{padding:22px;display:block;color:inherit;text-decoration:none}
+.subj,.go{transition:transform .2s,border-color .2s,box-shadow .2s}
+.subj{position:relative;overflow:hidden;background:var(--glass);border:1px solid var(--gb);border-radius:24px;padding:22px;display:block;color:inherit;text-decoration:none}
+.subj::before{content:attr(data-sym);position:absolute;right:-4px;top:-20px;font-family:Georgia,serif;font-size:6.5rem;color:var(--c);opacity:.14}
+.subj::after{content:"";position:absolute;inset:auto -30% -60% -30%;height:70%;background:radial-gradient(closest-side,var(--c),transparent);opacity:.18;transition:opacity .2s}
+.subj:hover,.subj:focus-visible{transform:translateY(-6px);border-color:var(--c);box-shadow:0 14px 36px color-mix(in srgb,var(--c) 38%,transparent)}
+.subj:hover::after{opacity:.4}
+.ico{font-size:1.7rem;width:54px;height:54px;border-radius:18px;display:grid;place-items:center;margin-bottom:14px;background:rgba(255,255,255,.08);border:1px solid var(--c)}
+.subj b{font-size:1.3rem;font-weight:800;display:block;position:relative}
+.subj span{color:var(--mut);font-size:.93rem;position:relative}
+.subj i{display:block;margin-top:14px;font-style:normal;color:var(--c);font-weight:700;font-size:.9rem;position:relative}
+.tag{display:inline-block;border:1px solid var(--c);color:var(--c);border-radius:999px;padding:3px 13px;font-size:.82rem;font-weight:700;margin:2px 4px 2px 0}
+.go:hover,.go:focus-visible{border-color:var(--cy);box-shadow:0 12px 32px rgba(34,211,238,.25);transform:translateY(-3px)}
+.avatar{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:1.2rem;background:linear-gradient(135deg,var(--vio),var(--pink));margin-bottom:10px;box-shadow:0 0 0 3px rgba(255,255,255,.12),0 0 24px rgba(139,92,246,.5)}
+select{font:inherit;padding:12px 16px;border-radius:999px;background:var(--glass);color:var(--ink);border:1px solid var(--gb);width:100%;max-width:340px}
+select option{color:#111}
+.marq{overflow:hidden;margin:36px -20px;padding:12px 0;white-space:nowrap;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.marq div{display:inline-block;animation:m 45s linear infinite}
+.marq span{display:inline-block;background:var(--glass);border:1px solid var(--gb);border-radius:999px;padding:6px 16px;margin:0 6px;font-family:Georgia,serif;color:var(--mut)}
+@keyframes m{to{transform:translateX(-50%)}}
+.rv{transition:opacity .6s,transform .25s,border-color .2s,box-shadow .2s}
+.js .rv:not(.on){opacity:0;transform:translateY(22px)}
+footer{position:relative;z-index:1;padding:40px 20px;text-align:center;color:var(--mut);font-size:.9rem;margin-top:40px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){.marq div,.grad,.blobs i{animation:none}.js .rv:not(.on){opacity:1;transform:none}}
+@media (max-width:600px){.blobs i:nth-child(3){display:none}h2{font-size:1.6rem}}
+</style>
+</head>
+<body>
+<div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="wrap">
+  <nav>
+    <span class="logo"><b>∑</b> Asesorías</span>
+    <div class="nav-r">
+      <a class="btn ghost" href="#areas">Áreas</a>
+      <button class="btn ghost icon-btn" id="tema" type="button" aria-label="Cambiar tema claro u oscuro">🌙</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <span class="chip">✨ Asesorías en línea y presenciales</span>
+    <h1>Entiende de verdad.<br><span class="grad">Sube de nivel.</span></h1>
+    <p>Ciencias Físico Matemáticas y Ciencias Químico Biológicas con asesores de nivel olímpico. Elige tu área y entra al perfil de tu asesor.</p>
+    <a class="btn" href="#areas">Elegir mi área 🚀</a>
+    <div class="eq">e<sup>iπ</sup> + 1 = 0 &nbsp;·&nbsp; E = mc² &nbsp;·&nbsp; ΔG = ΔH − TΔS</div>
+  </header>
+
+  <div class="stats">
+    <div class="stat rv"><b>+400</b><span>horas impartidas</span></div>
+    <div class="stat rv"><b>3+</b><span>años de experiencia</span></div>
+    <div class="stat rv"><b>2</b><span>áreas de ciencias</span></div>
+    <div class="stat rv"><b>OMM · TMF</b><span>preparación de olimpiadas</span></div>
+  </div>
+
+  <main>
+    <h2 id="areas" class="rv">Elige tu área</h2>
+    <div class="grid">
+      <a class="subj rv" href="https://alejandro-izazaga.github.io/asesorias-izazaga/" data-sym="∫" style="--c:#22d3ee">
+        <div class="ico" aria-hidden="true">⚛️</div><b>Ciencias Físico Matemáticas</b>
+        <span>Matemáticas y Física: álgebra, cálculo, mecánica, electromagnetismo y olimpiadas.</span><i>Ver asesor y asesorías →</i>
+      </a>
+      <a class="subj rv" href="https://bella1718.github.io/Asesorias-quimica/" data-sym="⌬" style="--c:#4ade80">
+        <div class="ico" aria-hidden="true">🧬</div><b>Ciencias Químico Biológicas</b>
+        <span>Química y Biología: reacciones, estequiometría, célula, genética y fisiología.</span><i>Ver asesor y asesorías →</i>
+      </a>
+    </div>
+    <p style="margin-top:18px"><select id="selector" aria-label="Área">
+      <option value="">O elige desde la lista…</option>
+      <option value="https://alejandro-izazaga.github.io/asesorias-izazaga/">Ciencias Físico Matemáticas</option>
+      <option value="https://bella1718.github.io/Asesorias-quimica/">Ciencias Químico Biológicas</option>
+    </select></p>
+
+    
+
+    <div class="marq" aria-hidden="true"><div id="marq"><span>∫ f(x)dx</span><span>F = ma</span><span>PV = nRT</span><span>ATP → ADP + Pᵢ</span><span>∇·E = ρ/ε₀</span><span>C₆H₁₂O₆</span><span>lim x→∞</span><span>ΔG = ΔH − TΔS</span><span>a² + b² = c²</span><span>DNA → RNA → proteína</span><span>iħ ∂ψ/∂t = Ĥψ</span><span>pH = −log[H⁺]</span></div></div>
+
+    <h2 class="rv">Nuestros asesores</h2>
+    <div class="grid">
+      <a class="card go rv" href="https://alejandro-izazaga.github.io/asesorias-izazaga/">
+        <div class="avatar" aria-hidden="true">AI</div><h3 class="serif" style="margin:0">Alejandro Izazaga</h3>
+        <p class="sub" style="margin:.3em 0 .6em">Estudiante de Física y Matemáticas (Ing. Nuclear), ESFM-IPN</p>
+        <span class="tag" style="--c:#22d3ee">Ciencias Físico Matemáticas</span>
+      </a>
+      <a class="card go rv" href="https://bella1718.github.io/Asesorias-quimica/">
+        <div class="avatar" aria-hidden="true">IB</div><h3 class="serif" style="margin:0">Isabella Borges</h3>
+        <p class="sub" style="margin:.3em 0 .6em">Estudiante de Ciencias de la Informática, UPIICSA · Asesora de Química y Biología</p>
+        <span class="tag" style="--c:#4ade80">Ciencias Químico Biológicas</span>
+      </a>
+    </div>
+  </main>
+</div>
+<footer>Reservas y dudas por WhatsApp · Asesorías académicas</footer>
+
+<script>
+document.documentElement.classList.add("js");
+(function(){
+  const $=id=>document.getElementById(id), root=document.documentElement;
+
+  /* Selector de área → página del asesor */
+  $("selector").onchange=e=>{if(e.target.value)location.href=e.target.value};
+
+  /* Tema claro/oscuro */
+  const btn=$("tema"), pinta=()=>{btn.textContent=root.dataset.theme==="light"?"☀️":"🌙"};
+  pinta();
+  btn.onclick=()=>{root.dataset.theme=root.dataset.theme==="light"?"dark":"light";try{localStorage.setItem("tema",root.dataset.theme)}catch(e){}pinta()};
+
+  /* Franja de fórmulas: duplicar para bucle continuo */
+  const mq=$("marq");mq.innerHTML+=mq.innerHTML;
+
+  /* Aparición al hacer scroll */
+  const rv=document.querySelectorAll(".rv");
+  if("IntersectionObserver" in window){
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.12});
+    rv.forEach(e=>io.observe(e));
+    setTimeout(()=>rv.forEach(e=>e.classList.add("on")),2500);
+  }else rv.forEach(e=>e.classList.add("on"));
+
+  /* Fondo: red de partículas y símbolos (ligero, se pausa si la pestaña no está visible) */
+  const c=$("fx"),x=c.getContext("2d"),S=["∑","∫","π","Ψ","∇","λ","Δ","∞","⌬","θ","ħ","√"];
+  const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+  let W,H,P=[],raf=0,last=0;
+  function size(){
+    W=c.width=innerWidth;H=c.height=innerHeight;
+    const n=Math.min(60,Math.floor(W*H/(W<600?30000:24000)));
+    P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25,s:Math.random()<.35?S[Math.random()*S.length|0]:null,z:12+Math.random()*22}));
+  }
+  function draw(t){
+    raf=0;
+    if(!still&&t-last<33){raf=requestAnimationFrame(draw);return}
+    last=t;
+    const light=root.dataset.theme==="light";
+    const cs=light?"rgba(91,33,182,.16)":"rgba(167,139,250,.2)", cd=light?"rgba(8,145,178,.5)":"rgba(34,211,238,.5)", cl=light?"91,33,182":"139,92,246";
+    x.clearRect(0,0,W,H);
+    for(const p of P){
+      if(!still){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}
+      if(p.s){x.font=p.z+"px Georgia";x.fillStyle=cs;x.fillText(p.s,p.x,p.y)}
+      else{x.beginPath();x.arc(p.x,p.y,1.6,0,6.3);x.fillStyle=cd;x.fill()}
+    }
+    for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){
+      const a=P[i],b=P[j],dx=a.x-b.x,dy=a.y-b.y,d2=dx*dx+dy*dy;
+      if(d2<14400){x.strokeStyle="rgba("+cl+","+(.14*(1-Math.sqrt(d2)/120))+")";x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}
+    }
+    if(!still)raf=requestAnimationFrame(draw);
+  }
+  const go=()=>{if(!raf)raf=requestAnimationFrame(draw)};
+  size();go();
+  let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(()=>{size();if(still)go()},150)});
+  document.addEventListener("visibilitychange",()=>{if(document.hidden){cancelAnimationFrame(raf);raf=0}else if(!still)go()});
+  btn.addEventListener("click",()=>{if(still)go()});
+})();
+</script>
+</body>
+</html>
